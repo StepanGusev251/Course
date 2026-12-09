@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PruferCore/PruferCore.csproj" Id="dbb4d8a1-95f8-4fa9-8c05-742cfc21f426" />
+  <Project Path="PruferWinForms/PruferWinForms.csproj" Id="60ee9ec2-98f0-4f9a-a148-fa7342c80d6a" />
+</Solution>
